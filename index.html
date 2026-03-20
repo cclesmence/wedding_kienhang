@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minh Hằng & Mạnh Kiên</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Crimson+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="NVT02988.jpg">
+</head>
+<body>
+    <header>
+        <a href="#top">Trang chủ</a>
+        <a href="#rsvp">Xác nhận tham dự</a>
+        <a href="#invitations">Thiệp mời</a>
+        <a href="#album">Album</a>
+        <a href="#location">Địa điểm</a>
+    </header>
+    <div class="container" id="top">
+        <section class="image-section">
+            <img src="1.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+        <section id="image-section" class="image-section">
+            <img src="2.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+        <section id="invitations" class="image-section">
+            <img src="3.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+        <section class="countdown-section">
+            <h2>ĐẾM NGƯỢC TỚI NGÀY ĐẶC BIỆT</h2>
+            <div class="event-buttons">
+                <button class="event-btn active" data-event="ceremony">
+                    <i class="fas fa-church"></i> Lễ Thành Hôn
+                </button>
+                <button class="event-btn" data-event="reception">
+                    <i class="fas fa-champagne-glasses"></i> Tiệc Cưới
+                </button>
+            </div>
+            <div class="countdown-container">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">0</div>
+                    <div class="countdown-label">Ngày</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">0</div>
+                    <div class="countdown-label">Giờ</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">0</div>
+                    <div class="countdown-label">Phút</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">0</div>
+                    <div class="countdown-label">Giây</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-section">
+            <img src="4.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+        <section id="album" class="image-section">
+            <img src="5.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+                <section class="image-section">
+            <img src="6.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+    
+        <section class="image-section">
+            <img src="7.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+        <section id="rsvp" class="rsvp-section">
+            <h2 class="rsvp-title">XÁC NHẬN THAM DỰ</h2>
+            <p class="rsvp-subtitle">Vui lòng xác nhận tham dự buổi tiệc của chúng tôi</p>
+            
+            <form id="rsvpForm" action="https://getform.io/f/bqoqndqb" method="POST">
+                <div class="form-group">
+                    <label for="fullName">Họ và Tên *</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Nhập họ và tên" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Số điện thoại *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Bạn có tham dự được không? *</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="attendance" value="Có tham dự" required> Có tham dự
+                        </label>
+                        <label>
+                            <input type="radio" name="attendance" value="Không thể tham dự"> Không thể tham dự
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Số khách: *</label>
+                    <select id="guests" name="guests" required>
+                        <option value="">-- Chọn số khách --</option>
+                        <option value="0">Không thể tham dự</option>
+                        <option value="1">1 người</option>
+                        <option value="2">2 người</option>
+                        <option value="3">3 người</option>
+                        <option value="4">4 người</option>
+                        <option value="5">5 người trở lên</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="note">Ghi chú (tuỳ chọn)</label>
+                    <textarea id="note" name="note" placeholder="Bạn có ghi chú nào không?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">Gửi Xác Nhận</button>
+                <div class="message" id="message"></div>
+            </form>
+        </section>
+
+        <section class="image-section">
+            <img src="8.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+        <section id="location" class="location-section">
+            <h2>ĐỊA CHỈ NHÀ CÔ DÂU</h2>
+            <p>Xóm 3, thôn Văn Khê, xã Kiều Phú, thành phố Hà Nội</p>
+            <div class="location-map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.2004!2d105.615944!3d20.972389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjDCsDU4JzIwLjYiTiAxMDXCsDM2JzU3LjQiRQ!5e0!3m2!1svi!2s!4v0000000000000!5m2!1svi!2s"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <div class="location-button">
+                <a href="https://www.google.com/maps?q=20.972389,105.615944&z=17" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i> Xem đường đi
+                </a>
+            </div>
+        </section>
+        
+        <section class="image-section">
+            <img src="9.png" alt="Mạnh Kiên & Minh Hằng">
+        </section>
+
+        <audio id="weddingMusic" autoplay loop>
+            <source src="Ordinary.mp3" type="audio/mpeg">
+        </audio>
+        <div class="music-control">
+            <button id="musicToggle">
+                <i class="fas fa-music"></i>
+                <span>Nhạc: Bật</span>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
