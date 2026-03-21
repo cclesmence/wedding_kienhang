@@ -104,8 +104,8 @@ attendanceRadios.forEach(r => r.addEventListener('change', updateGuestOptions));
 updateGuestOptions();
 
 const events = {
-  ceremony: new Date('2026-03-29T13:00:00').getTime(),
-  reception: new Date('2026-03-30T16:00:00').getTime()
+  ceremony: new Date('2026-03-30T13:00:00').getTime(),
+  reception: new Date('2026-03-29T16:00:00').getTime()
 };
 
 let currentEvent = 'ceremony';
