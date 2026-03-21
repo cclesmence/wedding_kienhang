@@ -46,11 +46,34 @@ form.addEventListener('submit', function(e) {
 const audio = document.getElementById('weddingMusic');
 const musicToggle = document.getElementById('musicToggle');
 
+// Function để phát nhạc lần đầu khi user tương tác
+function playAudioOnInteraction() {
+  audio.play().then(() => {
+    // Phát thành công, remove listener
+    document.removeEventListener('click', playAudioOnInteraction);
+    document.removeEventListener('touchstart', playAudioOnInteraction);
+    // Cập nhật nút toggle
+    if (musicToggle) {
+      musicToggle.querySelector('span').textContent = 'Nhạc: Tắt';
+    }
+  }).catch(error => {
+    console.error('Không thể phát nhạc:', error);
+  });
+}
+
+// Thêm listener cho click và touch để phát nhạc lần đầu
+document.addEventListener('click', playAudioOnInteraction);
+document.addEventListener('touchstart', playAudioOnInteraction);
+
 if (musicToggle) {
   musicToggle.addEventListener('click', function() {
     if (audio.paused) {
-      audio.play();
-      this.querySelector('span').textContent = 'Nhạc: Tắt';
+      audio.play().then(() => {
+        this.querySelector('span').textContent = 'Nhạc: Tắt';
+      }).catch(error => {
+        console.error('Không thể phát nhạc:', error);
+        // Có thể hiển thị thông báo cho người dùng
+      });
     } else {
       audio.pause();
       this.querySelector('span').textContent = 'Nhạc: Bật';
